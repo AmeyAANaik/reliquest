@@ -1,0 +1,15 @@
+plugins {
+    id 'project-conventions'
+}
+
+dependencies {
+    implementation platform('org.springframework.cloud:spring-cloud-dependencies:2023.0.3')
+    implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    developmentOnly 'org.springframework.boot:spring-boot-devtools'
+
+}
+
+springBoot {
+    mainClass = 'com.reliaquest.api.ApiApplication'
+}
